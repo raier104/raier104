@@ -1,54 +1,149 @@
-# Hi 👋, I'm Md. Raier Rahman Ove
+<div align="center">
 
-### Computer Science and Engineering Graduate | Software Developer from Bangladesh 🇧🇩
+# Md. Raier Rahman Ove
 
-I'm passionate about software development, problem-solving, and building practical applications. I enjoy exploring new technologies and continuously improving my development skills.
+### Software Developer | CSE Graduate
 
-### 🌱 Currently Learning
+<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Python+%7C+Django+Developer;Exploring+.NET+%26+Blazor;Building+Practical+Software+Solutions](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=18\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=500\&lines=Python+%7C+Django+Developer;Exploring+.NET+%26+Blazor;Building+Practical+Software+Solutions)" alt="Typing SVG" />
 
-- C#
-- .NET
-- Blazor
-- Software Engineering
+<p>
+&#x20; <a href="[https://github.com/raier104](https://github.com/raier104)">GitHub</a> •
+&#x20; <a href="[https://www.linkedin.com/in/raier-rahman-ove-2a6b3b239/](https://www.linkedin.com/in/raier-rahman-ove-2a6b3b239/)">LinkedIn</a> •
+&#x20; <a href="mailto\:raierrahman500\@gmail.com">Email</a>
+</p>
 
-### 💻 Technologies & Tools
+</div>
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,django,html,css,bootstrap,tailwind,js,git,github,vscode](https://skillicons.dev/icons?i=python,django,html,css,bootstrap,tailwind,js,git,github,vscode)" /> \</p>
+---
 
-### 🎯 Areas of Interest
+## 👨‍💻 About Me
 
-- Web Application Development
-- Backend Development
-- Software Engineering
-- Database Management
-- Problem Solving
+I'm a Computer Science and Engineering graduate from the **University of Asia Pacific**, passionate about software development and building practical, user-focused applications.
 
-### 🚀 Featured Projects
+- 💻 Interested in Software Engineering and Web Development.
+- 🚀 Experienced in developing web applications using Django.
+- 🌱 Currently exploring C#, .NET and Blazor.
+- 🔍 Enjoy solving problems and learning new technologies.
+- 🎯 Focused on continuous learning and professional growth.
 
-- **MEOW – Pet Management System:** A Django-based platform for pet products, veterinary appointments and daycare management.
-- **Ashbo Jabo – Online Ticket Booking System:** A transportation booking platform for buses, trains and flights.
+---
 
-### 💼 Experience
+## 🛠️ Tech Stack
 
-**Frontend Developer Intern – Eutropia IT**
+<div align="center">
 
-- Worked with HTML, CSS, Bootstrap and Tailwind CSS.
+**Languages & Frameworks**
+
+<img src="[https://skillicons.dev/icons?i=python,django,html,css,bootstrap,tailwind,js,cs,dotnet](https://skillicons.dev/icons?i=python,django,html,css,bootstrap,tailwind,js,cs,dotnet)" alt="Technologies" />
+
+**Tools & Platforms**
+
+<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite](https://skillicons.dev/icons?i=git,github,vscode,mysql,sqlite)" alt="Development Tools" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<table> <tr> <td width="50%">
+
+### 🐾 MEOW
+
+**Pet Management System**
+
+A Django-based pet management platform.
+
+- Pet product management
+- Veterinary appointments
+- Daycare booking
+- Role-based authorization
+- Payment integration
+
+**Tech:** Python, Django, SQLite
+
+[View Repository →](https://github.com/raier104/meow)
+
+</td>
+<td width="50%">
+
+### 🎫 Ashbo Jabo
+
+**Online Ticket Booking System**
+
+A transportation booking platform.
+
+- Bus ticket booking
+- Train ticket booking
+- Flight ticket booking
+- Payment integration
+- Booking management
+
+**Tech:** Web Technologies
+
+[View Repository →](https://github.com/raier104/Ashbo-Jabo-main)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 💼 Experience
+
+**Frontend Developer Intern — Eutropia IT**
+
 - Developed responsive frontend interfaces.
-
-### 📫 Connect With Me
-
-\<p align="left"> \<a href="[https://github.com/raier104](https://github.com/raier104)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/raier-rahman-ove-2a6b3b239/](https://www.linkedin.com/in/raier-rahman-ove-2a6b3b239/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="mailto\:raierrahman500\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \</p>
+- Worked with HTML, CSS, Bootstrap and Tailwind CSS.
+- Gained practical experience in frontend development.
 
 ---
 
-### 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-\<p align="center"> \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=raier104&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=raier104\&show_icons=true\&theme=tokyonight\&hide_border=true)"/> \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=raier104&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=raier104\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+<div align="center">
 
+<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=raier104&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=raier104\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
 
+<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=raier104&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=raier104\&layout=compact\&theme=github_dark\&hide_border=true)" alt="Most Used Languages" />
+
+<br/>
+
+<img width="60%" src="[https://streak-stats.demolab.com?user=raier104&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=raier104\&theme=github-dark-blue\&hide_border=true)" alt="GitHub Streak" />
+
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Keep Learning | Keep Building | Keep Growing 🚀\</i>
-\</p>
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="[https://github-profile-trophy.vercel.app/?username=raier104&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1](https://github-profile-trophy.vercel.app/?username=raier104\&theme=algolia\&no-frame=true\&no-bg=true\&margin-w=8\&row=1)" alt="GitHub Trophies" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="[https://github.com/raier104](https://github.com/raier104)"> 
+<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" /> \</a> 
+
+<a href="[https://www.linkedin.com/in/raier-rahman-ove-2a6b3b239/](https://www.linkedin.com/in/raier-rahman-ove-2a6b3b239/)"> 
+<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" /> \</a> 
+
+<a href="mailto\:raierrahman500\@gmail.com"> 
+<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" /> </a>
+
+</div>
+
+---
+
+<div align="center">
+
+*Keep Learning. Keep Building. Keep Growing.*
+
+</div>
